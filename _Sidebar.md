@@ -1,3 +1,3 @@
 #### Efnisyfirlit
-* [linkur](slóðin)
+* [Verkefni 1](slóðin)
 * 
